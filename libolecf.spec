@@ -11,7 +11,9 @@ URL:		https://github.com/libyal/libolecf
 License:	LGPL-3.0
 Group:		System/Libraries
 BuildRequires:	autoconf automake slibtool
+BuildRequires:	pkgconfig(fuse3)
 BuildSystem:	autotools
+Source100:	libolecf.rpmlintrc
 
 %description
 Library and tools for accessing the OLE 2 Compound File (OLECF) format
