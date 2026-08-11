@@ -3,7 +3,7 @@
 %define devname %mklibname olecf -d
 
 Name:		libolecf
-Version:	20240427
+Version:	20260526
 Release:	1
 Source0:	https://github.com/libyal/libolecf/releases/download/%{version}/libolecf-alpha-%{version}.tar.gz
 Summary:	Library and tools for accessing files in the OLECF format
